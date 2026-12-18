@@ -1,0 +1,726 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-12-17T10:40:00Z",
+  "categories": [
+    {
+      "id": "roupas-femininas",
+      "slug": "roupas-femininas",
+      "name": "Roupas Femininas",
+      "shortLabel": "Femininas",
+      "description": "Alfaiataria leve em linho, vestidos fluidos e camisas de algodão com caimento impecável.",
+      "heroImage": "/src/assets/images/cat_roupas_femininas_1797532984917.jpg",
+      "productType": "apparel-women"
+    },
+    {
+      "id": "roupas-masculinas",
+      "slug": "roupas-masculinas",
+      "name": "Roupas Masculinas",
+      "shortLabel": "Masculinas",
+      "description": "Overshirts estruturadas, camisetas heavyweight 280g e calças chino contemporâneas.",
+      "heroImage": "/src/assets/images/cat_roupas_masculinas_1797532984088.jpg",
+      "productType": "apparel-men"
+    },
+    {
+      "id": "eletronicos",
+      "slug": "eletronicos",
+      "name": "Produtos Eletrônicos",
+      "shortLabel": "Eletrônicos",
+      "description": "Áudio ANC de alta fidelidade, smartwatches AMOLED e periféricos mecânicos CNC.",
+      "heroImage": "/src/assets/images/cat_eletronicos_1797532985186.jpg",
+      "productType": "electronics"
+    },
+    {
+      "id": "produtos-naturais",
+      "slug": "produtos-naturais",
+      "name": "Produtos Naturais",
+      "shortLabel": "Naturais",
+      "description": "Séruns botânicos prensados a frio, óleos essenciais puros e chás orgânicos selecionados.",
+      "heroImage": "/src/assets/images/cat_produtos_naturais_1797533198765.jpg",
+      "productType": "natural"
+    },
+    {
+      "id": "sapatos",
+      "slug": "sapatos",
+      "name": "Sapatos",
+      "shortLabel": "Sapatos",
+      "description": "Tênis minimalistas em couro legítimo, botas Chelsea em nobuck e mocassins artesanais.",
+      "heroImage": "/src/assets/images/cat_sapatos_1797533197668.jpg",
+      "productType": "footwear"
+    }
+  ],
+  "products": [
+    {
+      "id": "yby-fem-blazer",
+      "slug": "conjunto-blazer-saia-linho-siena",
+      "title": "Conjunto Blazer & Saia Linho Siena",
+      "shortDescription": "Alfaiataria em linho misto respirável com corte reto e saia midi plissada.",
+      "descriptionMarkdown": "Confeccionado em mescla nobre de **70% linho natural e 30% viscose**, o Conjunto Siena entrega frescor térmico e caimento estruturado para o trabalho ou ocasiões sociais.\n\n### Detalhes da Modelagem\n- Blazer de um botão com ombreiras sutis e bolsos embutidos funcionais\n- Saia midi plissada com cintura alta e fechamento lateral invisível\n- Forro interno leve em algodão para evitar transparência",
+      "price": 349.0,
+      "compareAtPrice": 429.0,
+      "currency": "BRL",
+      "category": "roupas-femininas",
+      "productType": "apparel-women",
+      "tags": ["linho", "alfaiataria", "midi"],
+      "images": [
+        "/src/assets/images/cat_roupas_femininas_1797532984917.jpg"
+      ],
+      "stock": 24,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "areia", "name": "Areia Natural", "hex": "#D6CBB9" },
+        { "id": "preto", "name": "Preto Clássico", "hex": "#18181B" },
+        { "id": "terracota", "name": "Terracota Suave", "hex": "#B4533C" }
+      ],
+      "sizeOptionLabel": "Tamanho",
+      "sizeOptions": [
+        { "id": "pp", "label": "PP", "stock": 4, "priceDelta": 0 },
+        { "id": "p", "label": "P", "stock": 7, "priceDelta": 0 },
+        { "id": "m", "label": "M", "stock": 8, "priceDelta": 0 },
+        { "id": "g", "label": "G", "stock": 3, "priceDelta": 0 },
+        { "id": "gg", "label": "GG", "stock": 2, "priceDelta": 0 }
+      ],
+      "sizeGuide": [
+        { "size": "PP (34-36)", "measurements": "Busto 82–86 cm · Cintura 64–68 cm · Quadril 90–94 cm" },
+        { "size": "P (38)", "measurements": "Busto 87–91 cm · Cintura 69–73 cm · Quadril 95–99 cm" },
+        { "size": "M (40-42)", "measurements": "Busto 92–97 cm · Cintura 74–79 cm · Quadril 100–105 cm" },
+        { "size": "G (44)", "measurements": "Busto 98–103 cm · Cintura 80–85 cm · Quadril 106–111 cm" },
+        { "size": "GG (46)", "measurements": "Busto 104–110 cm · Cintura 86–92 cm · Quadril 112–118 cm" }
+      ],
+      "specs": [
+        { "label": "Composição", "value": "70% Linho, 30% Viscose" },
+        { "label": "Modelagem", "value": "Reta estruturada (True to size)" },
+        { "label": "Lavagem", "value": "Delicada a frio · Não usar secadora" }
+      ],
+      "highlights": [
+        "Tecido respirável ideal para climas quentes",
+        "Peças podem ser usadas juntas ou separadas",
+        "Primeira troca de tamanho gratuita em 7 dias"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007812031",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-fem-vestido",
+      "slug": "vestido-midi-viscose-fluida",
+      "title": "Vestido Midi Viscose Fluida",
+      "shortDescription": "Decote quadrado limpo, alças reguláveis e movimento leve em viscose sarjada.",
+      "descriptionMarkdown": "Um essencial atemporal de guarda-roupa. A viscose sarjada tem toque macio e caimento fluido que não marca o corpo.\n\n### Acabamento\n- Zíper posterior oculto e elástico discreto nas costas para ajuste confortável\n- Bolsos laterais embutidos na costura\n- Comprimento midi elegante abaixo do joelho",
+      "price": 219.0,
+      "compareAtPrice": 269.0,
+      "currency": "BRL",
+      "category": "roupas-femininas",
+      "productType": "apparel-women",
+      "tags": ["vestido", "viscose", "verão"],
+      "images": ["svg-card:dress"],
+      "stock": 19,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "oliva", "name": "Verde Oliva", "hex": "#5C6450" },
+        { "id": "marfim", "name": "Marfim", "hex": "#EAE6DF" },
+        { "id": "vinho", "name": "Borgonha", "hex": "#6D2832" }
+      ],
+      "sizeOptionLabel": "Tamanho",
+      "sizeOptions": [
+        { "id": "p", "label": "P", "stock": 6, "priceDelta": 0 },
+        { "id": "m", "label": "M", "stock": 7, "priceDelta": 0 },
+        { "id": "g", "label": "G", "stock": 4, "priceDelta": 0 },
+        { "id": "gg", "label": "GG", "stock": 2, "priceDelta": 0 }
+      ],
+      "sizeGuide": [
+        { "size": "P", "measurements": "Busto 86–90 cm · Cintura 68–72 cm · Comprimento 118 cm" },
+        { "size": "M", "measurements": "Busto 91–96 cm · Cintura 73–78 cm · Comprimento 120 cm" },
+        { "size": "G", "measurements": "Busto 97–102 cm · Cintura 79–84 cm · Comprimento 122 cm" },
+        { "size": "GG", "measurements": "Busto 103–108 cm · Cintura 85–90 cm · Comprimento 124 cm" }
+      ],
+      "specs": [
+        { "label": "Composição", "value": "100% Viscose Sarjada Pré-Encolhida" },
+        { "label": "Comprimento", "value": "Midi (118–124 cm)" },
+        { "label": "Bolsos", "value": "Sim, laterais embutidos" }
+      ],
+      "highlights": [
+        "Tecido pré-lavado que não encolhe após a primeira lavagem",
+        "Lastex discreto nas costas adapta-se ao busto"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007441092",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-fem-camisa",
+      "slug": "camisa-oversized-algodao-egipcio",
+      "title": "Camisa Oversized Algodão Egípcio",
+      "shortDescription": "Popeline de fibra longa com punhos amplos e botões madrepérola.",
+      "descriptionMarkdown": "Camisa ampla pensada para sobreposições ou uso fechado com alfaiataria. O algodão egípcio de fio 80/2 oferece toque acetinado e alta durabilidade.\n\n### Destaques\n- Prega traseira para liberdade de movimento nos ombros\n- Barra levemente arredondada",
+      "price": 189.0,
+      "currency": "BRL",
+      "category": "roupas-femininas",
+      "productType": "apparel-women",
+      "tags": ["camisa", "algodão", "oversized"],
+      "images": ["svg-card:shirt-women"],
+      "stock": 21,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "branco", "name": "Branco Puro", "hex": "#FAFAFA" },
+        { "id": "azul-celeste", "name": "Azul Celeste", "hex": "#A5C4D4" },
+        { "id": "preto", "name": "Preto", "hex": "#18181B" }
+      ],
+      "sizeOptionLabel": "Tamanho",
+      "sizeOptions": [
+        { "id": "pp", "label": "PP", "stock": 5, "priceDelta": 0 },
+        { "id": "p", "label": "P", "stock": 6, "priceDelta": 0 },
+        { "id": "m", "label": "M", "stock": 6, "priceDelta": 0 },
+        { "id": "g", "label": "G", "stock": 4, "priceDelta": 0 }
+      ],
+      "specs": [
+        { "label": "Tecido", "value": "100% Algodão Egípcio Popeline" },
+        { "label": "Corte", "value": "Oversized relaxado" }
+      ],
+      "highlights": [
+        "Passadoria fácil com acabamento anti-amassado leve",
+        "Botões naturais em madrepérola"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007091844",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-masc-overshirt",
+      "slug": "overshirt-sarja-pesada-chino",
+      "title": "Overshirt Sarja Pesada & Calça Chino",
+      "shortDescription": "Conjunto masculino em sarja 340g de algodão orgânico com bolsos utilitários.",
+      "descriptionMarkdown": "Inspirada no vestuário utilitário europeu, a **Overshirt Yby** funciona como jaqueta leve ou camisa estruturada sobre camisetas básicas, combinada à calça chino de corte reto.\n\n### Construção\n- Costuras duplas reforçadas e botões de resina fosca\n- Sarja peletizada macia desde o primeiro uso",
+      "price": 329.0,
+      "compareAtPrice": 399.0,
+      "currency": "BRL",
+      "category": "roupas-masculinas",
+      "productType": "apparel-men",
+      "tags": ["overshirt", "sarja", "chino"],
+      "images": [
+        "/src/assets/images/cat_roupas_masculinas_1797532984088.jpg"
+      ],
+      "stock": 20,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "oliva", "name": "Oliva Carvão", "hex": "#4A5240" },
+        { "id": "grafite", "name": "Grafite Escuro", "hex": "#27272A" },
+        { "id": "caqui", "name": "Caqui Pedra", "hex": "#C2B8A3" }
+      ],
+      "sizeOptionLabel": "Tamanho",
+      "sizeOptions": [
+        { "id": "p", "label": "P", "stock": 4, "priceDelta": 0 },
+        { "id": "m", "label": "M", "stock": 7, "priceDelta": 0 },
+        { "id": "g", "label": "G", "stock": 5, "priceDelta": 0 },
+        { "id": "gg", "label": "GG", "stock": 3, "priceDelta": 0 },
+        { "id": "xg", "label": "XG", "stock": 1, "priceDelta": 0 }
+      ],
+      "sizeGuide": [
+        { "size": "P (38)", "measurements": "Tórax 92–97 cm · Cintura 76–80 cm · Comprimento 71 cm" },
+        { "size": "M (40-42)", "measurements": "Tórax 98–104 cm · Cintura 81–86 cm · Comprimento 73 cm" },
+        { "size": "G (44)", "measurements": "Tórax 105–111 cm · Cintura 87–92 cm · Comprimento 75 cm" },
+        { "size": "GG (46)", "measurements": "Tórax 112–118 cm · Cintura 93–98 cm · Comprimento 77 cm" }
+      ],
+      "specs": [
+        { "label": "Gramatura", "value": "Sarja 340 g/m² 100% Algodão Orgânico" },
+        { "label": "Caimento", "value": "Regular / Reto" },
+        { "label": "Bolsos", "value": "2 frontais com lapela + 2 laterais na calça" }
+      ],
+      "highlights": [
+        "Alta resistência ao desgaste diário sem perder maciez",
+        "Versátil para composições casuais ou smart-casual"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007554120",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-masc-tee",
+      "slug": "camiseta-heavyweight-280g-supima",
+      "title": "Camiseta Heavyweight 280g Supima",
+      "shortDescription": "Malha encorpada de algodão Supima com gola canelada de 2,5cm que não laceia.",
+      "descriptionMarkdown": "Desenvolvida para manter a forma impecável ao longo do dia. A gramatura de 280g oferece estrutura sem superaquecer.\n\n### Diferenciais\n- Gola alta em ribana reforçada com costura dupla\n- Ombro levemente deslocado para visual moderno",
+      "price": 129.0,
+      "compareAtPrice": 159.0,
+      "currency": "BRL",
+      "category": "roupas-masculinas",
+      "productType": "apparel-men",
+      "tags": ["camiseta", "heavyweight", "supima"],
+      "images": ["svg-card:tshirt-men"],
+      "stock": 32,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "preto", "name": "Preto Carvão", "hex": "#18181B" },
+        { "id": "offwhite", "name": "Off-White", "hex": "#F5F5F4" },
+        { "id": "marinho", "name": "Azul Marinho", "hex": "#1E293B" },
+        { "id": "musgo", "name": "Verde Musgo", "hex": "#3F4A3C" }
+      ],
+      "sizeOptionLabel": "Tamanho",
+      "sizeOptions": [
+        { "id": "p", "label": "P", "stock": 8, "priceDelta": 0 },
+        { "id": "m", "label": "M", "stock": 10, "priceDelta": 0 },
+        { "id": "g", "label": "G", "stock": 9, "priceDelta": 0 },
+        { "id": "gg", "label": "GG", "stock": 5, "priceDelta": 0 }
+      ],
+      "specs": [
+        { "label": "Tecido", "value": "100% Algodão Supima 280g/m²" },
+        { "label": "Gola", "value": "Ribana 2,5cm anti-laceamento" }
+      ],
+      "highlights": [
+        "Zero transparência mesmo na cor Off-White",
+        "Pré-encolhida em lavanderia industrial"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005006988310",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-masc-jaqueta",
+      "slug": "jaqueta-corta-vento-minimal-tech",
+      "title": "Jaqueta Corta-Vento Minimal Tech",
+      "shortDescription": "Tecido ripstop hidrorrepelente com zíper selado YKK e capuz embutido na gola.",
+      "descriptionMarkdown": "Proteção leve contra vento e garoa urbana sem volume excessivo. Dobra facilmente dentro do próprio bolso interno.\n\n### Detalhes\n- Tratamento DWR livre de PFC\n- Punhos com ajuste discreto e dois bolsos com zíper oculto",
+      "price": 289.0,
+      "currency": "BRL",
+      "category": "roupas-masculinas",
+      "productType": "apparel-men",
+      "tags": ["jaqueta", "impermeável", "urbano"],
+      "images": ["svg-card:jacket-men"],
+      "stock": 15,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "grafite", "name": "Grafite", "hex": "#27272A" },
+        { "id": "musgo", "name": "Verde Musgo", "hex": "#4B5548" },
+        { "id": "areia", "name": "Areia", "hex": "#D4CBB8" }
+      ],
+      "sizeOptionLabel": "Tamanho",
+      "sizeOptions": [
+        { "id": "p", "label": "P", "stock": 3, "priceDelta": 0 },
+        { "id": "m", "label": "M", "stock": 5, "priceDelta": 0 },
+        { "id": "g", "label": "G", "stock": 4, "priceDelta": 0 },
+        { "id": "gg", "label": "GG", "stock": 3, "priceDelta": 0 }
+      ],
+      "specs": [
+        { "label": "Material", "value": "Nylon Ripstop Fosco 115g/m²" },
+        { "label": "Zíper", "value": "YKK AquaGuard selado" }
+      ],
+      "highlights": [
+        "Repelente à água e à prova de vento",
+        "Compactável para viagens e mochila"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007200419",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-ele-kit-anc",
+      "slug": "fones-anc-studio-buds-smartwatch-kit",
+      "title": "Kit Fones ANC Buds & Smartwatch AMOLED",
+      "shortDescription": "Cancelamento ativo de ruído híbrido de 45dB com estojo em alumínio e relógio AMOLED.",
+      "descriptionMarkdown": "Combo de produtividade e áudio móvel com pareamento multiponto instantâneo para Android e iOS.\n\n### O que inclui\n- **Fones ANC Buds**: 36 horas totais com o estojo em alumínio escovado e carregamento USB-C\n- **Smartwatch 1.85\" AMOLED**: Monitoramento contínuo de frequência cardíaca, oxigenação, sono e 100 modos esportivos com resistência 5ATM",
+      "price": 469.0,
+      "compareAtPrice": 589.0,
+      "currency": "BRL",
+      "category": "eletronicos",
+      "productType": "electronics",
+      "tags": ["anc", "smartwatch", "bluetooth-5.4"],
+      "images": [
+        "/src/assets/images/cat_eletronicos_1797532985186.jpg"
+      ],
+      "stock": 18,
+      "active": true,
+      "colorOptionLabel": "Acabamento",
+      "colorOptions": [
+        { "id": "obsidian", "name": "Preto Fosco & Alumínio", "hex": "#18181B" },
+        { "id": "titanium", "name": "Titânio Prata", "hex": "#A1A1AA" }
+      ],
+      "sizeOptionLabel": "Configuração",
+      "sizeOptions": [
+        { "id": "kit-completo", "label": "Kit Fones + Smartwatch", "stock": 10, "priceDelta": 0 },
+        { "id": "somente-fones", "label": "Somente Fones ANC", "stock": 8, "priceDelta": -190 }
+      ],
+      "specs": [
+        { "label": "Bluetooth", "value": "5.4 Multiponto (LDAC / AAC)" },
+        { "label": "Cancelamento", "value": "ANC Híbrido até -45dB" },
+        { "label": "Bateria", "value": "36h (Fones + Case) / 10 dias (Relógio)" },
+        { "label": "Proteção", "value": "IPX5 (Fones) / 5ATM (Relógio)" }
+      ],
+      "highlights": [
+        "Garantia de 12 meses contra defeitos eletrônicos",
+        "Compatível com iOS e Android via aplicativo dedicado",
+        "Carregamento rápido USB-C (10 min = 3h de reprodução)"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007655012",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-ele-headphone",
+      "slug": "fone-over-ear-planar-studio-k1",
+      "title": "Fone Over-Ear Planar Studio K1",
+      "shortDescription": "Drivers planares de 45mm em titânio escovado, USB-C DAC e 48h de autonomia.",
+      "descriptionMarkdown": "Construção premium para audição crítica ou trabalho concentrado. Arco revestido em couro macio e conchas articuladas em liga leve.\n\n### Conectividade\n- Bluetooth 5.4 Lossless + cabo USB-C com DAC de 24-bit/96kHz integrado",
+      "price": 689.0,
+      "compareAtPrice": 840.0,
+      "currency": "BRL",
+      "category": "eletronicos",
+      "productType": "electronics",
+      "tags": ["hi-res", "over-ear", "usb-c"],
+      "images": [
+        "/src/assets/images/product_headphone_studio_1797530526232.jpg"
+      ],
+      "stock": 14,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "titanio", "name": "Titânio Escovado", "hex": "#8D8D8A" },
+        { "id": "preto", "name": "Preto Anodizado", "hex": "#27272A" }
+      ],
+      "sizeOptionLabel": "Edição",
+      "sizeOptions": [
+        { "id": "padrao", "label": "Padrão Bluetooth + P2", "stock": 9, "priceDelta": 0 },
+        { "id": "dac-pro", "label": "Edição DAC USB-C + Case", "stock": 5, "priceDelta": 60 }
+      ],
+      "specs": [
+        { "label": "Transdutor", "value": "Planar Magnético 45mm" },
+        { "label": "Resposta", "value": "10Hz – 42kHz" },
+        { "label": "Autonomia", "value": "Até 48 horas" }
+      ],
+      "highlights": [
+        "Almofadas substituíveis em espuma viscoelástica",
+        "Microfones duplos com redução de ruído em chamadas"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005006829104",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-ele-keyboard",
+      "slug": "teclado-mecanico-cnc-75-trimode",
+      "title": "Teclado Mecânico CNC 75% Tri-Mode",
+      "shortDescription": "Chassi em alumínio 6063 usinado, gasket mount, hot-swappable e keycaps PBT.",
+      "descriptionMarkdown": "Digitação silenciosa e precisa para programadores, editores e uso diário. Funciona via cabo USB-C, receptor 2.4GHz ou Bluetooth em até 3 dispositivos.\n\n### Especificações\n- Bateria interna de 4000mAh\n- Compatível com macOS e Windows com troca rápida por chave lateral",
+      "price": 549.0,
+      "compareAtPrice": 679.0,
+      "currency": "BRL",
+      "category": "eletronicos",
+      "productType": "electronics",
+      "tags": ["teclado", "cnc", "wireless"],
+      "images": [
+        "/src/assets/images/product_mechanical_keyboard_1797530527521.jpg"
+      ],
+      "stock": 12,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "prata", "name": "Prata & Cinza", "hex": "#D4D4D8" },
+        { "id": "grafite", "name": "Grafite Fosco", "hex": "#3F3F46" }
+      ],
+      "sizeOptionLabel": "Tipo de Switch",
+      "sizeOptions": [
+        { "id": "linear", "label": "Linear Silencioso", "stock": 7, "priceDelta": 0 },
+        { "id": "tatil", "label": "Tátil Suave", "stock": 5, "priceDelta": 20 }
+      ],
+      "specs": [
+        { "label": "Layout", "value": "75% (84 teclas) ANSI" },
+        { "label": "Estrutura", "value": "Alumínio CNC + Gasket Mount" },
+        { "label": "Conexão", "value": "USB-C / 2.4GHz / Bluetooth 5.2" }
+      ],
+      "highlights": [
+        "Switches hot-swappable de 5 pinos pré-lubrificados",
+        "Keycaps Double-Shot PBT resistentes a brilho"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005006498211",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-nat-serum",
+      "slug": "serum-facial-botanico-rosa-mosqueta",
+      "title": "Sérum Botânico Rosa Mosqueta & Jojoba",
+      "shortDescription": "Óleo facial 100% vegetal prensado a frio com vitamina E e extrato de eucalipto.",
+      "descriptionMarkdown": "Fórmula minimalista sem silicones, parabenos ou fragrâncias sintéticas. Nutre a barreira cutânea deixando toque seco e luminoso.\n\n### Modo de Uso\n- Aplique de 3 a 4 gotas sobre a pele limpa à noite ou antes do protetor solar\n- Embalagem em vidro âmbar com proteção UV para preservar os ativos botânicos",
+      "price": 139.0,
+      "compareAtPrice": 175.0,
+      "currency": "BRL",
+      "category": "produtos-naturais",
+      "productType": "natural",
+      "tags": ["vegano", "prensado-a-frio", "skincare"],
+      "images": [
+        "/src/assets/images/cat_produtos_naturais_1797533198765.jpg"
+      ],
+      "stock": 28,
+      "active": true,
+      "colorOptionLabel": "Fórmula",
+      "colorOptions": [
+        { "id": "rosa-jojoba", "name": "Rosa Mosqueta & Jojoba", "hex": "#C27D38" },
+        { "id": "sem-fragrancia", "name": "Puro Sem Óleos Essenciais", "hex": "#E3C57E" }
+      ],
+      "sizeOptionLabel": "Volume",
+      "sizeOptions": [
+        { "id": "30ml", "label": "30 ml", "stock": 14, "priceDelta": 0 },
+        { "id": "60ml", "label": "60 ml", "stock": 8, "priceDelta": 75 },
+        { "id": "kit-creme", "label": "Sérum 30ml + Creme", "stock": 6, "priceDelta": 95 }
+      ],
+      "specs": [
+        { "label": "Origem", "value": "Extração a frio certificada" },
+        { "label": "Composição", "value": "Rosa Canina, Simmondsia Chinensis, Tocoferol" },
+        { "label": "Certificação", "value": "100% Vegano · Cruelty-Free" }
+      ],
+      "highlights": [
+        "Livre de parabenos, petrolatos e corantes artificiais",
+        "Frasco em vidro âmbar reciclável com conta-gotas de precisão",
+        "Indicado para peles secas, mistas e sensíveis"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007910322",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-nat-oleo",
+      "slug": "oleo-essencial-lavanda-francesa-puro",
+      "title": "Óleo Essencial Puro Lavanda Francesa",
+      "shortDescription": "Destilado a vapor de flores de Lavandula angustifolia para difusores e aromaterapia.",
+      "descriptionMarkdown": "Óleo essencial 100% puro, sem diluição em óleos minerais. Ideal para rituais noturnos de relaxamento, difusores ultrassônicos ou diluição em óleo carreador.\n\n### Notas Aromáticas\n- Floral herbáceo limpo com fundo amadeirado suave",
+      "price": 89.0,
+      "currency": "BRL",
+      "category": "produtos-naturais",
+      "productType": "natural",
+      "tags": ["aromaterapia", "lavanda", "puro"],
+      "images": ["svg-card:essential-oil"],
+      "stock": 35,
+      "active": true,
+      "colorOptionLabel": "Variedade",
+      "colorOptions": [
+        { "id": "lavanda", "name": "Lavanda Francesa", "hex": "#8B7BA8" },
+        { "id": "eucalipto", "name": "Eucalipto Globulus", "hex": "#5B7C67" },
+        { "id": "cedro", "name": "Cedro Atlas", "hex": "#8C6239" }
+      ],
+      "sizeOptionLabel": "Volume",
+      "sizeOptions": [
+        { "id": "15ml", "label": "15 ml", "stock": 18, "priceDelta": 0 },
+        { "id": "30ml", "label": "30 ml", "stock": 12, "priceDelta": 45 },
+        { "id": "50ml", "label": "50 ml", "stock": 5, "priceDelta": 85 }
+      ],
+      "specs": [
+        { "label": "Método", "value": "Destilação por arraste a vapor" },
+        { "label": "Pureza", "value": "100% Puro Grau Aromaterapêutico" }
+      ],
+      "highlights": [
+        "Gotejador dosador integrado na tampa lacrada",
+        "Laudo cromatográfico por lote"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007119043",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-nat-matcha",
+      "slug": "cha-matcha-cerimonial-organico-uji",
+      "title": "Chá Matcha Cerimonial Orgânico Uji",
+      "shortDescription": "Primeira colheita sombreada moída em pedra de granito, rico em L-teanina e antioxidantes.",
+      "descriptionMarkdown": "Cultivado sob sombreamento por 21 dias para concentrar clorofila e aminoácidos, resultando em sabor umami adocicado e zero amargor.\n\n### Preparo Sugerido\n- 2g de matcha para 70ml de água a 75°C batidos com chasen ou mixer até espumar",
+      "price": 159.0,
+      "compareAtPrice": 195.0,
+      "currency": "BRL",
+      "category": "produtos-naturais",
+      "productType": "natural",
+      "tags": ["orgânico", "matcha", "superalimento"],
+      "images": ["svg-card:matcha"],
+      "stock": 22,
+      "active": true,
+      "colorOptionLabel": "Grau",
+      "colorOptions": [
+        { "id": "cerimonial", "name": "Cerimonial Verde Vibrante", "hex": "#4D7C3E" },
+        { "id": "hojicha", "name": "Hojicha Tostado", "hex": "#7C5836" }
+      ],
+      "sizeOptionLabel": "Peso",
+      "sizeOptions": [
+        { "id": "50g", "label": "Lata 50g", "stock": 12, "priceDelta": 0 },
+        { "id": "100g", "label": "Refil 100g", "stock": 10, "priceDelta": 110 }
+      ],
+      "specs": [
+        { "label": "Colheita", "value": "Primeira safra (Ichibancha)" },
+        { "label": "Ingredientes", "value": "100% Camellia sinensis orgânica" }
+      ],
+      "highlights": [
+        "Energia estável sem picos de cafeína",
+        "Embalagem hermética bloqueadora de luz"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007339201",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-sap-tenis",
+      "slug": "tenis-minimal-couro-camurca",
+      "title": "Tênis Minimal Couro Legítimo & Camurça",
+      "shortDescription": "Cabedal em couro napa macio com recortes em camurça e solado de borracha vulcanizada.",
+      "descriptionMarkdown": "Silhueta limpa inspirada nos clássicos tênis italianos de quadra. Combina perfeitamente com jeans, sarja ou alfaiataria casual.\n\n### Conforto & Materiais\n- Palmilha anatômica removível com amortecimento em PU de alta densidade\n- Forro interno respirável em couro natural\n- Costura lateral blaqueada (solado costurado ao cabedal para máxima durabilidade)",
+      "price": 389.0,
+      "compareAtPrice": 469.0,
+      "currency": "BRL",
+      "category": "sapatos",
+      "productType": "footwear",
+      "tags": ["couro", "tênis", "unissex"],
+      "images": [
+        "/src/assets/images/cat_sapatos_1797533197668.jpg"
+      ],
+      "stock": 30,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "offwhite-cafe", "name": "Off-White & Café", "hex": "#E7E2D8" },
+        { "id": "preto-total", "name": "Preto Monocromático", "hex": "#18181B" },
+        { "id": "areia-camurca", "name": "Areia & Caramelo", "hex": "#C8B89D" }
+      ],
+      "sizeOptionLabel": "Numeração (BR)",
+      "sizeOptions": [
+        { "id": "36", "label": "36", "stock": 3, "priceDelta": 0 },
+        { "id": "37", "label": "37", "stock": 4, "priceDelta": 0 },
+        { "id": "38", "label": "38", "stock": 6, "priceDelta": 0 },
+        { "id": "39", "label": "39", "stock": 5, "priceDelta": 0 },
+        { "id": "40", "label": "40", "stock": 5, "priceDelta": 0 },
+        { "id": "41", "label": "41", "stock": 4, "priceDelta": 0 },
+        { "id": "42", "label": "42", "stock": 3, "priceDelta": 0 }
+      ],
+      "sizeGuide": [
+        { "size": "BR 36", "measurements": "Palmilha 24,0 cm" },
+        { "size": "BR 37", "measurements": "Palmilha 24,7 cm" },
+        { "size": "BR 38", "measurements": "Palmilha 25,3 cm" },
+        { "size": "BR 39", "measurements": "Palmilha 26,0 cm" },
+        { "size": "BR 40", "measurements": "Palmilha 26,7 cm" },
+        { "size": "BR 41", "measurements": "Palmilha 27,3 cm" },
+        { "size": "BR 42", "measurements": "Palmilha 28,0 cm" }
+      ],
+      "specs": [
+        { "label": "Cabedal", "value": "Couro Napa Bovino + Camurça Legítima" },
+        { "label": "Solado", "value": "Borracha Natural Costurada (3,2 cm)" },
+        { "label": "Forma", "value": "Padrão brasileira (peça seu número habitual)" }
+      ],
+      "highlights": [
+        "Solado inteiramente costurado ao cabedal (não descola)",
+        "Acompanha par extra de cadarços encerados",
+        "Troca de numeração sem custo na primeira solicitação"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007721450",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-sap-bota",
+      "slug": "bota-chelsea-nobuck-solado-tratorado",
+      "title": "Bota Chelsea Nobuck Solado Tratorado",
+      "shortDescription": "Cano médio com elásticos laterais reforçados e solado antiderrapante leve em EVA.",
+      "descriptionMarkdown": "Calce prático sem cadarços com visual robusto e elegante. Tratamento hidrofóbico no nobuck protege contra respingos.\n\n### Detalhes\n- Puxador traseiro em gorgurão de alta tenacidade\n- Solado tratorado ultraleve que absorve impacto ao caminhar",
+      "price": 449.0,
+      "compareAtPrice": 529.0,
+      "currency": "BRL",
+      "category": "sapatos",
+      "productType": "footwear",
+      "tags": ["bota", "chelsea", "nobuck"],
+      "images": ["svg-card:chelsea-boot"],
+      "stock": 18,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "tabaco", "name": "Marrom Tabaco", "hex": "#6E4730" },
+        { "id": "preto", "name": "Preto Fosco", "hex": "#18181B" }
+      ],
+      "sizeOptionLabel": "Numeração (BR)",
+      "sizeOptions": [
+        { "id": "37", "label": "37", "stock": 3, "priceDelta": 0 },
+        { "id": "38", "label": "38", "stock": 4, "priceDelta": 0 },
+        { "id": "39", "label": "39", "stock": 4, "priceDelta": 0 },
+        { "id": "40", "label": "40", "stock": 4, "priceDelta": 0 },
+        { "id": "41", "label": "41", "stock": 3, "priceDelta": 0 }
+      ],
+      "specs": [
+        { "label": "Material", "value": "Couro Nobuck Hidrofugado" },
+        { "label": "Solado", "value": "Micro-expandido Tratorado Leve" }
+      ],
+      "highlights": [
+        "Elástico lateral de alta recuperação que não deforma",
+        "Peso reduzido apesar do visual tratorado"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005007044112",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    },
+    {
+      "id": "yby-sap-mocassim",
+      "slug": "mocassim-loafer-camurca-macia",
+      "title": "Mocassim Loafer Camurça Macia",
+      "shortDescription": "Construção flexível sem forro rígido, ideal para uso com ou sem meias invisíveis.",
+      "descriptionMarkdown": "Costura manual no peito do pé com solado flexível em borracha bipartida que acompanha a curvatura natural da pisada.\n\n### Versatilidade\n- Do escritório ao fim de semana com máximo conforto térmico",
+      "price": 319.0,
+      "currency": "BRL",
+      "category": "sapatos",
+      "productType": "footwear",
+      "tags": ["loafer", "mocassim", "camurça"],
+      "images": ["svg-card:loafer"],
+      "stock": 20,
+      "active": true,
+      "colorOptionLabel": "Cor",
+      "colorOptions": [
+        { "id": "caramelo", "name": "Caramelo", "hex": "#A66A3E" },
+        { "id": "marinho", "name": "Azul Marinho", "hex": "#1E3A5F" },
+        { "id": "grafite", "name": "Grafite", "hex": "#3F3F46" }
+      ],
+      "sizeOptionLabel": "Numeração (BR)",
+      "sizeOptions": [
+        { "id": "36", "label": "36", "stock": 3, "priceDelta": 0 },
+        { "id": "37", "label": "37", "stock": 4, "priceDelta": 0 },
+        { "id": "38", "label": "38", "stock": 5, "priceDelta": 0 },
+        { "id": "39", "label": "39", "stock": 4, "priceDelta": 0 },
+        { "id": "40", "label": "40", "stock": 4, "priceDelta": 0 }
+      ],
+      "specs": [
+        { "label": "Cabedal", "value": "Camurça Bovina Flexível" },
+        { "label": "Palmilha", "value": "Espuma viscoelástica revestida em couro" }
+      ],
+      "highlights": [
+        "Extremamente leve e dobrável para malas de viagem",
+        "Acabamento manual na gáspea"
+      ],
+      "sourceMeta": {
+        "provider": "aliexpress_sync",
+        "externalId": "AE-1005006881034",
+        "lastSyncedAt": "2026-12-17T10:15:00Z"
+      }
+    }
+  ]
+}

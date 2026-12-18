@@ -1,0 +1,6 @@
+{
+  "name": "Vértice Studio",
+  "description": "Vitrine estática PWA de objetos de design, áudio e mobiliário minimalista preparada para Cloudflare Pages, Supabase e Efí Bank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
